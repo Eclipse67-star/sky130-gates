@@ -8,6 +8,6 @@ module adder_subtractor (
     output wire And
 );
     assign y = a + b;
-    assign And c & d;
+    assign And = c & d;
  
 endmodule
